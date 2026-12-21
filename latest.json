@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 3,
-  "versionName": "0.2.0",
-  "tag": "v0.2.0",
+  "versionCode": 4,
+  "versionName": "0.2.1",
+  "tag": "v0.2.1",
   "publishedAt": "2026-12-21",
-  "changelog": "初始私有发布基线（六列片库、统一空间播放与隔离浏览器）。",
-  "apkName": "VisionHub-0.2.0-11a3c7ef.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.0/VisionHub-0.2.0-11a3c7ef.apk",
-  "sha256": "11a3c7efbd2bff9ddc7ef47f903227697426d7d8695658ad2d9cb1fed2865761",
-  "sizeBytes": 127766648
+  "changelog": "接入自动检查更新与非计费 Wi-Fi 自动下载，在「设置」页可一键检查并升级后续版本。",
+  "apkName": "VisionHub-0.2.1-e7176b7a.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.1/VisionHub-0.2.1-e7176b7a.apk",
+  "sha256": "e7176b7ac20186668c42d49641b4ddb88b1ebdf04cd02c329dca68b0d721ef1f",
+  "sizeBytes": 127174254
 }
