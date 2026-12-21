@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 13,
-  "versionName": "0.2.10",
-  "tag": "v0.2.10",
+  "versionCode": 14,
+  "versionName": "0.2.11",
+  "tag": "v0.2.11",
   "publishedAt": "2026-12-21",
-  "changelog": "VisionHub 0.2.10\n- 左翼新增快速归档，支持组合筛选并保存常用分类。\n- 右翼新增快速导航，可直接访问收藏、历史、下载和最近搜索。\n- 更新影院选座和控制条，优化注视反馈与返回键顺序。",
-  "apkName": "VisionHub-0.2.10-b20d7917.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.10/VisionHub-0.2.10-b20d7917.apk",
-  "sha256": "b20d7917753c0e85f8e7c472a9b775d58932f33b22f1958575c9e972134272ec",
-  "sizeBytes": 91831199
+  "changelog": "统一材质与界面；正式版构建；更新检查并入共用模块；稳定性修复。",
+  "apkName": "VisionHub-0.2.11-ae33c751.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.11/VisionHub-0.2.11-ae33c751.apk",
+  "sha256": "ae33c751f1a761180a4d07706ed4287dc5ef067634dbb7a705c624a64e0ac608",
+  "sizeBytes": 82357253
 }
