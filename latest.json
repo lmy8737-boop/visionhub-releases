@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 8,
-  "versionName": "0.2.5",
-  "tag": "v0.2.5",
+  "versionCode": 9,
+  "versionName": "0.2.6",
+  "tag": "v0.2.6",
   "publishedAt": "2026-12-20",
-  "changelog": "VR 格式提到一级入口，格式名改中文；新增清晰度选项；详情页新增「用其他应用打开」（VisionX 浏览器 / PICO 浏览器 / PICO 播放器）；新下载页；鱼眼与 VR 画面过大问题修正；与 VisionX 0.4.7 同步底座（共享沉浸背景库）",
-  "apkName": "VisionHub-0.2.5-8bb05547.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.5/VisionHub-0.2.5-8bb05547.apk",
-  "sha256": "8bb055470d6d477effd09f7a74d0aaf5bb78e21048902a1a87a4480ebe368d12",
-  "sizeBytes": 127798579
+  "changelog": "VR 片默认取最高清晰度（部分站从 480p 提升到 4K），识别更多清晰度标签并接入网页高清通道；「用播放器打开」同样交出最高档；同步 VisionX 0.4.8 底座：安装包更小，8K 背景改为按需下载并共享",
+  "apkName": "VisionHub-0.2.6-94955bdf.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.6/VisionHub-0.2.6-94955bdf.apk",
+  "sha256": "94955bdf545f9d840844727c44a0f682a97ac47df006fd4c37602f1670ccef06",
+  "sizeBytes": 90805984
 }
