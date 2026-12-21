@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 11,
-  "versionName": "0.2.8",
-  "tag": "v0.2.8",
+  "versionCode": 12,
+  "versionName": "0.2.9",
+  "tag": "v0.2.9",
   "publishedAt": "2026-12-21",
-  "changelog": "VisionHub 0.2.8\n- VR 控制条移到眼前更近处，显示时背景柔和压暗，看进度条不再重影\n- 修复画质菜单上方选项选不中\n- 筛选面板：选中项白底更醒目，没有结果的选项变灰不可点；数量按跨站实际搜到的作品计算",
-  "apkName": "VisionHub-0.2.8-4194e0da.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.8/VisionHub-0.2.8-4194e0da.apk",
-  "sha256": "4194e0da2ad19fc80f98a1d4ef8f36361b15bb6ddb2ab562213b01dc3b0e76a2",
-  "sizeBytes": 95842147
+  "changelog": "VisionHub 0.2.9\n- VR 底栏改成单行，远近和俯仰放进「画面」弹卡，不常用的收进「^」\n- 播放失败时可重新获取或切换线路\n- 网页播放菜单统一贴着按钮弹出",
+  "apkName": "VisionHub-0.2.9-3469f1c3.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.9/VisionHub-0.2.9-3469f1c3.apk",
+  "sha256": "3469f1c3f8368a6d1190a9dd2e9f10f91e3aff634e7c91f7c0008a3e7f8fa684",
+  "sizeBytes": 95908811
 }
