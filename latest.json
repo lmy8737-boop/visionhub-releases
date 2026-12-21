@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 9,
-  "versionName": "0.2.6",
-  "tag": "v0.2.6",
-  "publishedAt": "2026-12-20",
-  "changelog": "VR 片默认取最高清晰度（部分站从 480p 提升到 4K），识别更多清晰度标签并接入网页高清通道；「用播放器打开」同样交出最高档；同步 VisionX 0.4.8 底座：安装包更小，8K 背景改为按需下载并共享",
-  "apkName": "VisionHub-0.2.6-94955bdf.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.6/VisionHub-0.2.6-94955bdf.apk",
-  "sha256": "94955bdf545f9d840844727c44a0f682a97ac47df006fd4c37602f1670ccef06",
-  "sizeBytes": 90805984
+  "versionCode": 10,
+  "versionName": "0.2.7",
+  "tag": "v0.2.7",
+  "publishedAt": "2026-12-21",
+  "changelog": "VisionHub 0.2.7\n- VR 播放新增底部控制条：进度条、拉远拉近、角度调节，并带最小化和关闭；音量可提升到 200%\n- 首页新增圆形筛选按钮，可组合 VR180/VR360、4K/1080p、中文字幕，跨站查找\n- 站点页按清晰度、内容和更新频率自动推荐排序，更多站点按类型分组\n- 修复每日大赛、51 吃瓜、黑料网黑屏；修复 JableTV 闪退\n- 用其他应用打开：可直接选 VisionX 浏览器、PICO 浏览器、PICO 播放器",
+  "apkName": "VisionHub-0.2.7-8488e838.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.7/VisionHub-0.2.7-8488e838.apk",
+  "sha256": "8488e838b94d993f327dc6efec1ff8e8b79a3f05c0ea6012f292a748a78d8f8c",
+  "sizeBytes": 96114001
 }
