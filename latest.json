@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 4,
-  "versionName": "0.2.1",
-  "tag": "v0.2.1",
-  "publishedAt": "2026-12-21",
-  "changelog": "接入自动检查更新与非计费 Wi-Fi 自动下载，在「设置」页可一键检查并升级后续版本。",
-  "apkName": "VisionHub-0.2.1-e7176b7a.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.1/VisionHub-0.2.1-e7176b7a.apk",
-  "sha256": "e7176b7ac20186668c42d49641b4ddb88b1ebdf04cd02c329dca68b0d721ef1f",
-  "sizeBytes": 127174254
+  "versionCode": 5,
+  "versionName": "0.2.2",
+  "tag": "v0.2.2",
+  "publishedAt": "2026-12-20",
+  "changelog": "VR 视频自动识别并进入 VR；播放设置新增「VR 观看」手动入口；VR 底栏支持格式、左右互换、回正和平面观看。影院和沉浸新增「环境」按钮。",
+  "apkName": "VisionHub-0.2.2-d1751062.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.2/VisionHub-0.2.2-d1751062.apk",
+  "sha256": "d175106232bbb81d799b422e19a2bf5bb787b72331024db9c76a0509cf60a63d",
+  "sizeBytes": 127223402
 }
