@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 16,
-  "versionName": "0.2.13",
-  "tag": "v0.2.13",
+  "versionCode": 17,
+  "versionName": "0.2.14",
+  "tag": "v0.2.14",
   "publishedAt": "2026-12-21",
-  "changelog": "修复导航的注视动效：看向图标时图标上抬、名字浮现。",
-  "apkName": "VisionHub-0.2.13-48af4ef3.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.13/VisionHub-0.2.13-48af4ef3.apk",
-  "sha256": "48af4ef3fa155122c7e6b3f22b0d4b036c0e1fb155a34889467ea6f474c58fc1",
-  "sizeBytes": 82475904
+  "changelog": "控制条固定显示清晰度，普通视频默认带 VR 按钮，去掉重复的收藏，× 只关影片并回到片库。",
+  "apkName": "VisionHub-0.2.14-583e2685.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.14/VisionHub-0.2.14-583e2685.apk",
+  "sha256": "583e2685fd653df7e54e12da9205f7fa7c22f24397c5a3ef0cd4dafe954fc2bf",
+  "sizeBytes": 82589944
 }
