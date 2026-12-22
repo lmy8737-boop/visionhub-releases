@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 18,
-  "versionName": "0.2.15",
-  "tag": "v0.2.15",
+  "versionCode": 19,
+  "versionName": "0.2.16",
+  "tag": "v0.2.16",
   "publishedAt": "2026-12-21",
-  "changelog": "窗口圆角外不再有灰底。关掉影片后系统圆球会一起回来。VR 里低头不再冒 ×，× 随控制条出现，看向场景左右边缘也会淡入。「用 VR 观看」更显眼，躺姿巨幕移到最下面。",
-  "apkName": "VisionHub-0.2.15-e1ea0a8e.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.15/VisionHub-0.2.15-e1ea0a8e.apk",
-  "sha256": "e1ea0a8e66b02129d19ac9f44b431073c99c006b3518e5d1eec3ade9d711380a",
-  "sizeBytes": 82608032
+  "changelog": "控制条往下一拉就收起，也可以捏时间文字或画面下方的空处。捏两下播放或暂停。字幕统一在画面下方。",
+  "apkName": "VisionHub-0.2.16-9c6a6496.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.16/VisionHub-0.2.16-9c6a6496.apk",
+  "sha256": "9c6a6496fcdf657e738971a133f915cfce14e393db5f4dce11026ed10a67f72a",
+  "sizeBytes": 82659120
 }
