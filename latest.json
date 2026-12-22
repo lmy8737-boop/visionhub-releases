@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 20,
-  "versionName": "0.2.17",
-  "tag": "v0.2.17",
+  "versionCode": 21,
+  "versionName": "0.2.18",
+  "tag": "v0.2.18",
   "publishedAt": "2026-12-22",
-  "changelog": "打磨全部过渡动画：开片、关片、切换影院和 VR 都柔和衔接。修复退出 VR 后立刻关片会退出应用。修复关片后返回键没反应，作品详情按返回回到列表。重点按钮样式统一，「用 VR 观看」固定在最上方。",
-  "apkName": "VisionHub-0.2.17-a10e9178.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.17/VisionHub-0.2.17-a10e9178.apk",
-  "sha256": "a10e91782cffa956e3cd6838b013f1a299256e3bd01b35fbf45074dd58b36599",
-  "sizeBytes": 82708296
+  "changelog": "看着控制条、在上面找按钮时不再自动消失，移开视线才收起，窗口、沉浸、影院和 VR 都一样。网页入口整理，过渡更顺。",
+  "apkName": "VisionHub-0.2.18-b4ac5790.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.18/VisionHub-0.2.18-b4ac5790.apk",
+  "sha256": "b4ac5790e8eeb9a85c75668d7172eca53eab659602bbd59a079d29d526671c72",
+  "sizeBytes": 82753075
 }
