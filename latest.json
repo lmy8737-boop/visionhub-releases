@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 19,
-  "versionName": "0.2.16",
-  "tag": "v0.2.16",
-  "publishedAt": "2026-12-21",
-  "changelog": "控制条往下一拉就收起，也可以捏时间文字或画面下方的空处。捏两下播放或暂停。字幕统一在画面下方。",
-  "apkName": "VisionHub-0.2.16-9c6a6496.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.16/VisionHub-0.2.16-9c6a6496.apk",
-  "sha256": "9c6a6496fcdf657e738971a133f915cfce14e393db5f4dce11026ed10a67f72a",
-  "sizeBytes": 82659120
+  "versionCode": 20,
+  "versionName": "0.2.17",
+  "tag": "v0.2.17",
+  "publishedAt": "2026-12-22",
+  "changelog": "打磨全部过渡动画：开片、关片、切换影院和 VR 都柔和衔接。修复退出 VR 后立刻关片会退出应用。修复关片后返回键没反应，作品详情按返回回到列表。重点按钮样式统一，「用 VR 观看」固定在最上方。",
+  "apkName": "VisionHub-0.2.17-a10e9178.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.17/VisionHub-0.2.17-a10e9178.apk",
+  "sha256": "a10e91782cffa956e3cd6838b013f1a299256e3bd01b35fbf45074dd58b36599",
+  "sizeBytes": 82708296
 }
