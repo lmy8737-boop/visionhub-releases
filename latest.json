@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 25,
-  "versionName": "0.2.22",
-  "tag": "v0.2.22",
+  "versionCode": 26,
+  "versionName": "0.2.23",
+  "tag": "v0.2.23",
   "publishedAt": "2026-12-23",
-  "changelog": "VR 里低头、抬头、转头都能捏出控制条，出现在正看的方向；立体片的控制条移到人物前面，减轻重影",
-  "apkName": "VisionHub-0.2.22-3da4c635.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.22/VisionHub-0.2.22-3da4c635.apk",
-  "sha256": "3da4c6356619ebee533ede9f4eb2e6591a138e2d37527176b4412f62af330f11",
-  "sizeBytes": 31122954
+  "changelog": "VR 片源格式识别重做：不再把 VR180 片当巨幕放，片头是黑场或 logo 的片子会自动改对。VR 控制条移远，看久了不容易虚。进场途中返回不再留下黑场景。拖动滑条不会再把没认出的片子记成平面。",
+  "apkName": "VisionHub-0.2.23-0b46ea48.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.23/VisionHub-0.2.23-0b46ea48.apk",
+  "sha256": "0b46ea48fd365fcf06dac7720ba22d55ed49a0781736b10eb9f073169789c7ec",
+  "sizeBytes": 31132258
 }
