@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 28,
-  "versionName": "0.2.25",
-  "tag": "v0.2.25",
+  "versionCode": 31,
+  "versionName": "0.2.28",
+  "tag": "v0.2.28",
   "publishedAt": "2026-12-23",
-  "changelog": "左右眼合成的 VR 片自动对焦，不用每部手调；进片和回正时画面始终端正，不再忽高忽低；上一部片的调节不再影响下一部；低头看脚下和看两侧没有生硬的黑边；VR 设置里「身形」改叫「高矮」，「立体」改为「对焦」并默认自动",
-  "apkName": "VisionHub-0.2.25-4bbdf93c.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.25/VisionHub-0.2.25-4bbdf93c.apk",
-  "sha256": "4bbdf93c322a3593f0a273366e33ab8bb062ba5231d84589db1ad88dee214530",
-  "sizeBytes": 31154618
+  "changelog": "新增榜单：总榜、VR 榜和人物照片墙，点开自动找线路播放；VR 专区片源大增，双眼 VR 直接进场；可以看头显里自己下载的影片；影院新增两个影厅；环绕片进场更连贯、自动对焦。",
+  "apkName": "VisionHub-0.2.28-ff9726c7.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.28/VisionHub-0.2.28-ff9726c7.apk",
+  "sha256": "ff9726c7797c4bb1e1d4e971638a830b2ddab5e78a47c456899425230d780df1",
+  "sizeBytes": 31384137
 }
