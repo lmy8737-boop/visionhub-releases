@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 22,
-  "versionName": "0.2.19",
-  "tag": "v0.2.19",
+  "versionCode": 23,
+  "versionName": "0.2.20",
+  "tag": "v0.2.20",
   "publishedAt": "2026-12-22",
-  "changelog": "修复高码率 VR 片占满内存导致的闪退；DTS、TrueHD 音轨可直接播放；安装包从 83 MB 缩小到 31 MB。",
-  "apkName": "VisionHub-0.2.19-0eec8a3b.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.19/VisionHub-0.2.19-0eec8a3b.apk",
-  "sha256": "0eec8a3b601d4a77d5c1d7eae68c2b70710ea0d9e0fb24c4e0e4bde47adf63ba",
-  "sizeBytes": 31037998
+  "changelog": "VR 观看改进：转头看身后不再变黑，人物比例更自然，自动识别会说明结果，「远近」「高低」「身形」「立体」各管一件事；更多菜单排版更整齐。",
+  "apkName": "VisionHub-0.2.20-15135746.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.20/VisionHub-0.2.20-15135746.apk",
+  "sha256": "15135746c61fe1435111e3746192fbaa27bf2bd80083398b391ae704554038f5",
+  "sizeBytes": 31115926
 }
