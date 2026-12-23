@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 27,
-  "versionName": "0.2.24",
-  "tag": "v0.2.24",
+  "versionCode": 28,
+  "versionName": "0.2.25",
+  "tag": "v0.2.25",
   "publishedAt": "2026-12-23",
-  "changelog": "VR 控制条固定在画面偏下的位置，始终保持 1.3 米远。画面里的人凑得很近时，控制条身后会柔和变暗，不再重影。",
-  "apkName": "VisionHub-0.2.24-656d1a88.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.24/VisionHub-0.2.24-656d1a88.apk",
-  "sha256": "656d1a880b51398ec8881c4fc0175c42a554f3cf49c5ee4bdacfcbbf69e5fc78",
-  "sizeBytes": 31135662
+  "changelog": "左右眼合成的 VR 片自动对焦，不用每部手调；进片和回正时画面始终端正，不再忽高忽低；上一部片的调节不再影响下一部；低头看脚下和看两侧没有生硬的黑边；VR 设置里「身形」改叫「高矮」，「立体」改为「对焦」并默认自动",
+  "apkName": "VisionHub-0.2.25-4bbdf93c.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.25/VisionHub-0.2.25-4bbdf93c.apk",
+  "sha256": "4bbdf93c322a3593f0a273366e33ab8bb062ba5231d84589db1ad88dee214530",
+  "sizeBytes": 31154618
 }
