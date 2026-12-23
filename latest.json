@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 33,
-  "versionName": "0.2.30",
-  "tag": "v0.2.30",
+  "versionCode": 34,
+  "versionName": "0.2.31",
+  "tag": "v0.2.31",
   "publishedAt": "2026-12-23",
-  "changelog": "站点按好用程度重新排序，每个站名后面写明是什么类型、做什么用；更多站点按用途分组，AI 短剧放到外面。",
-  "apkName": "VisionHub-0.2.30-96d0856e.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.30/VisionHub-0.2.30-96d0856e.apk",
-  "sha256": "96d0856eae62e4b8eef76e20a6a6f7e03ee67168a53648bbaed773f9ed95a610",
-  "sizeBytes": 31415941
+  "changelog": "首页站点栏减到最多六个，间距加宽，更容易点中。",
+  "apkName": "VisionHub-0.2.31-630674e1.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.31/VisionHub-0.2.31-630674e1.apk",
+  "sha256": "630674e1873bf1aaa889205986e3a662871e18f702bcc38f0a56d7a483c66cbf",
+  "sizeBytes": 31415921
 }
