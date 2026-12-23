@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 24,
-  "versionName": "0.2.21",
-  "tag": "v0.2.21",
+  "versionCode": 25,
+  "versionName": "0.2.22",
+  "tag": "v0.2.22",
   "publishedAt": "2026-12-23",
-  "changelog": "修复遇到 220° 鱼眼片源时列表可能打不开的问题，并支持这种格式。VR 画面转头看一圈都完整，人物比例更自然，自动识别会说明结果。",
-  "apkName": "VisionHub-0.2.21-fd34d4a8.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.21/VisionHub-0.2.21-fd34d4a8.apk",
-  "sha256": "fd34d4a83bd5db21d438cdd4614cdb75fecbdbd458b0055f9dd54eccb4989211",
-  "sizeBytes": 31115874
+  "changelog": "VR 里低头、抬头、转头都能捏出控制条，出现在正看的方向；立体片的控制条移到人物前面，减轻重影",
+  "apkName": "VisionHub-0.2.22-3da4c635.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.22/VisionHub-0.2.22-3da4c635.apk",
+  "sha256": "3da4c6356619ebee533ede9f4eb2e6591a138e2d37527176b4412f62af330f11",
+  "sizeBytes": 31122954
 }
