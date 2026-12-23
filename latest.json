@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 34,
-  "versionName": "0.2.31",
-  "tag": "v0.2.31",
+  "versionCode": 35,
+  "versionName": "0.2.32",
+  "tag": "v0.2.32",
   "publishedAt": "2026-12-23",
-  "changelog": "首页站点栏减到最多六个，间距加宽，更容易点中。",
-  "apkName": "VisionHub-0.2.31-630674e1.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.31/VisionHub-0.2.31-630674e1.apk",
-  "sha256": "630674e1873bf1aaa889205986e3a662871e18f702bcc38f0a56d7a483c66cbf",
-  "sizeBytes": 31415921
+  "changelog": "设置里可以打开密码锁，默认关闭。",
+  "apkName": "VisionHub-0.2.32-de5bfdf0.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.32/VisionHub-0.2.32-de5bfdf0.apk",
+  "sha256": "de5bfdf03b50b83b90412e7f9a47124e0e0edbcacb71f513da3e20b3fef90b0a",
+  "sizeBytes": 31439041
 }
