@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 23,
-  "versionName": "0.2.20",
-  "tag": "v0.2.20",
-  "publishedAt": "2026-12-22",
-  "changelog": "VR 观看改进：转头看身后不再变黑，人物比例更自然，自动识别会说明结果，「远近」「高低」「身形」「立体」各管一件事；更多菜单排版更整齐。",
-  "apkName": "VisionHub-0.2.20-15135746.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.20/VisionHub-0.2.20-15135746.apk",
-  "sha256": "15135746c61fe1435111e3746192fbaa27bf2bd80083398b391ae704554038f5",
-  "sizeBytes": 31115926
+  "versionCode": 24,
+  "versionName": "0.2.21",
+  "tag": "v0.2.21",
+  "publishedAt": "2026-12-23",
+  "changelog": "修复遇到 220° 鱼眼片源时列表可能打不开的问题，并支持这种格式。VR 画面转头看一圈都完整，人物比例更自然，自动识别会说明结果。",
+  "apkName": "VisionHub-0.2.21-fd34d4a8.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.21/VisionHub-0.2.21-fd34d4a8.apk",
+  "sha256": "fd34d4a83bd5db21d438cdd4614cdb75fecbdbd458b0055f9dd54eccb4989211",
+  "sizeBytes": 31115874
 }
