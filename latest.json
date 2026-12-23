@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 21,
-  "versionName": "0.2.18",
-  "tag": "v0.2.18",
+  "versionCode": 22,
+  "versionName": "0.2.19",
+  "tag": "v0.2.19",
   "publishedAt": "2026-12-22",
-  "changelog": "看着控制条、在上面找按钮时不再自动消失，移开视线才收起，窗口、沉浸、影院和 VR 都一样。网页入口整理，过渡更顺。",
-  "apkName": "VisionHub-0.2.18-b4ac5790.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.18/VisionHub-0.2.18-b4ac5790.apk",
-  "sha256": "b4ac5790e8eeb9a85c75668d7172eca53eab659602bbd59a079d29d526671c72",
-  "sizeBytes": 82753075
+  "changelog": "修复高码率 VR 片占满内存导致的闪退；DTS、TrueHD 音轨可直接播放；安装包从 83 MB 缩小到 31 MB。",
+  "apkName": "VisionHub-0.2.19-0eec8a3b.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.19/VisionHub-0.2.19-0eec8a3b.apk",
+  "sha256": "0eec8a3b601d4a77d5c1d7eae68c2b70710ea0d9e0fb24c4e0e4bde47adf63ba",
+  "sizeBytes": 31037998
 }
