@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 35,
-  "versionName": "0.2.32",
-  "tag": "v0.2.32",
+  "versionCode": 36,
+  "versionName": "0.2.33",
+  "tag": "v0.2.33",
   "publishedAt": "2026-12-23",
-  "changelog": "设置里可以打开密码锁，默认关闭。",
-  "apkName": "VisionHub-0.2.32-de5bfdf0.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.32/VisionHub-0.2.32-de5bfdf0.apk",
-  "sha256": "de5bfdf03b50b83b90412e7f9a47124e0e0edbcacb71f513da3e20b3fef90b0a",
-  "sizeBytes": 31439041
+  "changelog": "环绕片拉远不再变形。影厅与环境图和 VisionX 共用一份，不再重复下载。云海空岛更清晰。修复关闭漂移会退出的问题。",
+  "apkName": "VisionHub-0.2.33-c026275a.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.33/VisionHub-0.2.33-c026275a.apk",
+  "sha256": "c026275a250a41993449dd0262bcf8a38bf30374e295a4028615b46be9cd975b",
+  "sizeBytes": 31451741
 }
