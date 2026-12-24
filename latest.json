@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 36,
-  "versionName": "0.2.33",
-  "tag": "v0.2.33",
+  "versionCode": 37,
+  "versionName": "0.2.34",
+  "tag": "v0.2.34",
   "publishedAt": "2026-12-23",
-  "changelog": "环绕片拉远不再变形。影厅与环境图和 VisionX 共用一份，不再重复下载。云海空岛更清晰。修复关闭漂移会退出的问题。",
-  "apkName": "VisionHub-0.2.33-c026275a.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.33/VisionHub-0.2.33-c026275a.apk",
-  "sha256": "c026275a250a41993449dd0262bcf8a38bf30374e295a4028615b46be9cd975b",
-  "sizeBytes": 31451741
+  "changelog": "换影厅不再闪一下默认影厅：灯光渐暗，影片不停，银幕滑到新位置，新影厅再亮起来。看片时点「^」就能收藏，窗口、影院、VR 里都有，下载的片子也能收藏。声音从蓝牙耳机播出时，控制条最右端亮一颗小蓝点。",
+  "apkName": "VisionHub-0.2.34-2ca15a20.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.34/VisionHub-0.2.34-2ca15a20.apk",
+  "sha256": "2ca15a202f8f677af6a0909bb084f96669e855ed0b0fac3b665cebb4efad1332",
+  "sizeBytes": 31484053
 }
