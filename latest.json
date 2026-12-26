@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 40,
-  "versionName": "0.2.37",
-  "tag": "v0.2.37",
+  "versionCode": 41,
+  "versionName": "0.2.38",
+  "tag": "v0.2.38",
   "publishedAt": "2026-12-25",
-  "changelog": "看片时看向左边，可以在设置里改成打叉返回。控制条停留、快进秒数、上下滑手势、长片直接进影院或沉浸都能自己选。没改过的一切照旧。",
-  "apkName": "VisionHub-0.2.37-069d8270.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.37/VisionHub-0.2.37-069d8270.apk",
-  "sha256": "069d8270b2c10ebe1166e27fa7a15e51a9edf73024e25a6ff53f3296380cf05c",
-  "sizeBytes": 31589446
+  "changelog": "- 换上全新的应用图标。\n- 功能没有变化。",
+  "apkName": "VisionHub-0.2.38-997171b9.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.38/VisionHub-0.2.38-997171b9.apk",
+  "sha256": "997171b9bc82a7f16c18feca2c8daf5fa681f907a36489811babf8f0eae81d42",
+  "sizeBytes": 32618398
 }
