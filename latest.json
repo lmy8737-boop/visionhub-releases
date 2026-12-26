@@ -1,13 +1,13 @@
 {
   "appName": "VisionHub",
   "packageName": "cn.visionx.hub",
-  "versionCode": 42,
-  "versionName": "0.2.39",
-  "tag": "v0.2.39",
-  "publishedAt": "2026-12-25",
-  "changelog": "出问题会自动发送记录。修复榜单筛选闪退、分类收藏丢失、外部片库两部片串记录、影院进 VR 没画面。",
-  "apkName": "VisionHub-0.2.39-95abc331.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.39/VisionHub-0.2.39-95abc331.apk",
-  "sha256": "95abc3318d925e6c3a2ef5c58b7764edaca4b953041b870c6842a09432867f33",
-  "sizeBytes": 33011633
+  "versionCode": 43,
+  "versionName": "0.2.40",
+  "tag": "v0.2.40",
+  "publishedAt": "2026-12-26",
+  "changelog": "巨幕影厅：把影片往上拖时，座椅不再挡住底栏和圆点，影片能抬得更高，半躺着看也方便。默认高度不变。",
+  "apkName": "VisionHub-0.2.40-de2973af.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionhub-releases/releases/download/v0.2.40/VisionHub-0.2.40-de2973af.apk",
+  "sha256": "de2973af26f72f1b79853f86d4fca87d98bfb5d3dbc08114d2bdbcc40246f401",
+  "sizeBytes": 33016953
 }
